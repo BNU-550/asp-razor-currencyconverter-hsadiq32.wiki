@@ -49,16 +49,24 @@ Implement a simple currency convertor script using Razor Pages.  You may hard-co
 ![](https://github.com/BNU-550/asp-razor-currencyconverter-hsadiq32/blob/master/Screenshots/Task%202/Home%20page%20-%20Razor%20Currency%20Converter%20-%20Google%20Chrome%2013_10_2021%2017_27_15.png)
 ## Question 3 (2 marks)
 
-Explain the difference between client-side code and server-side code.
+**Explain the difference between client-side code and server-side code.**
 
-[INSERT ANSWER HERE]
+Client-side code is utilised on the client's hardware/computer where data can be processed, stored and altered making the client side of the operation less dependant of external factors, like the server-side. With this the client-side code can modify and load page elements without having to contact the given server every time an action is executed by storing a local cache of what's needed and using varying scripts to run actions, thus reducing the bandwidth stress for the server and also making elements load much faster due to the resources cached and processed locally. With this, there are many programming languages which can process and execute data on the clients hardware/software such as:
+
+ - Javascript
+ - VBScript
+ - HTML
+ - CSS
+ - AJAX
+
+Server-side code is centralised to a specific address where clients can download and upload data, this could be downloading the contents of a webpage to uploading a HTML form with user information. With this input and output connection with the client, server-side code has the higher privilege of controlling how content is processed and displayed, with access to the full source code unlike the on a typical client-side computer. Therefore server-side code can: connect databases, create privileges for users, ban certain clients, adapt and update server contents accordingly and much more.
 
 ## Question 4 (2 marks)
-What is the purpose of a database in a web application?
+**What is the purpose of a database in a web application?**
 
-[INSERT ANSWER HERE]
+The purpose of a database in a web application is foremost allowing the client to access their customised data efficiently. This gives the user to modify client-side data within the web app providers set boundaries which can range from filtering information to processing data to produce a more accustomed experience to the user. The by-product of this is putting less strain on a connection with the server as less bandwidth would have to be communicated between peers also making the web app load faster due to the data being stored locally removing excessive ping from the server for data.
 
 ## Question 5 (4 marks)
-Discuss the differences and similarities between ASP.NET Web Forms and ASP.NET Core Razor pages and explain why Razor Pages is more appropriate for modern web application development compared to Web Forms (Include at least 2 references and write at least 200 words)
+**Discuss the differences and similarities between ASP.NET Web Forms and ASP.NET Core Razor pages and explain why Razor Pages is more appropriate for modern web application development compared to Web Forms (Include at least 2 references and write at least 200 words)**
 
 [INSERT ANSWER HERE]
