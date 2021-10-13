@@ -9,10 +9,19 @@ Create a simple Razor Pages script which lets a user enter their name and email 
 Make sure that your form can only accept a valid email address, and displays a suitable error message if no name
 is entered. 
 
-*[INSERT A LINK TO YOUR GITHUB CODE HERE]*     
+[Task 1 Github Code](https://github.com/BNU-550/asp-razor-currencyconverter-hsadiq32/tree/master/Task%201%20-%20SimpleRazorPage)  
 
-*[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME AND EMAIL ADDRESS]*
+### Index page
+![](https://github.com/BNU-550/asp-razor-currencyconverter-hsadiq32/blob/master/Screenshots/Task%201/Home%20page%20-%20Razor%20Currency%20Converter%20-%20Google%20Chrome%2013_10_2021%2015_26_05.png)
 
+### Both text inputs require an input or the user will be notified to do so when submitting 
+![](https://github.com/BNU-550/asp-razor-currencyconverter-hsadiq32/blob/master/Screenshots/Task%201/Home%20page%20-%20Razor%20Currency%20Converter%20-%20Google%20Chrome%2013_10_2021%2015_26_37.png)
+
+### HTML requires a properly formatted email address
+![](https://github.com/BNU-550/asp-razor-currencyconverter-hsadiq32/blob/master/Screenshots/Task%201/Home%20page%20-%20Razor%20Currency%20Converter%20-%20Google%20Chrome%2013_10_2021%2015_27_18.png)
+
+### Homepage name changes to what was inputted and shows prompt upon success
+![](https://github.com/BNU-550/asp-razor-currencyconverter-hsadiq32/blob/master/Screenshots/Task%201/Home%20page%20-%20Razor%20Currency%20Converter%20-%20Google%20Chrome%2013_10_2021%2015_29_06.png)
 
 ## Task 2 (4 marks)
 
@@ -22,7 +31,7 @@ Implement a simple currency convertor script using Razor Pages.  You may hard-co
 
 *[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]*
 
-## Question 3 (2 markS)
+## Question 3 (2 marks)
 
 Explain the difference between client-side code and server-side code.
 
