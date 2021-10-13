@@ -27,10 +27,26 @@ is entered.
 
 Implement a simple currency convertor script using Razor Pages.  You may hard-code the exchange rate into the script. 
 
-*[INSERT A LINK TO YOUR GITHUB CODE HERE]*
+[Task 2 Github Code](https://github.com/BNU-550/asp-razor-currencyconverter-hsadiq32/tree/master/Task%202%20-%20RazorCurrencyConverter)
 
-*[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]*
+### Index Page
+![](https://github.com/BNU-550/asp-razor-currencyconverter-hsadiq32/blob/master/Screenshots/Task%202/Home%20page%20-%20Razor%20Currency%20Converter%20-%20Google%20Chrome%2013_10_2021%2017_24_20.png)
 
+### Both dropdown menus can be mix-matched with each other
+![](https://github.com/BNU-550/asp-razor-currencyconverter-hsadiq32/blob/master/Screenshots/Task%202/Dropdown.png)
+
+### Error message if both currencies are the same
+![](https://github.com/BNU-550/asp-razor-currencyconverter-hsadiq32/blob/master/Screenshots/Task%202/Home%20page%20-%20Razor%20Currency%20Converter%20-%20Google%20Chrome%2013_10_2021%2017_25_55.png)
+
+### Error message if amount entered is negative
+![](https://github.com/BNU-550/asp-razor-currencyconverter-hsadiq32/blob/master/Screenshots/Task%202/Home%20page%20-%20Razor%20Currency%20Converter%20-%20Google%20Chrome%2013_10_2021%2017_26_38.png)
+
+### HTML does not allow any letters to be submitted
+![](https://github.com/BNU-550/asp-razor-currencyconverter-hsadiq32/blob/master/Screenshots/Task%202/Home%20page%20-%20Razor%20Currency%20Converter%20-%20Google%20Chrome%2013_10_2021%2017_26_10.png)
+
+### All conversions work well
+![](https://github.com/BNU-550/asp-razor-currencyconverter-hsadiq32/blob/master/Screenshots/Task%202/Home%20page%20-%20Razor%20Currency%20Converter%20-%20Google%20Chrome%2013_10_2021%2017_26_58.png)
+![](https://github.com/BNU-550/asp-razor-currencyconverter-hsadiq32/blob/master/Screenshots/Task%202/Home%20page%20-%20Razor%20Currency%20Converter%20-%20Google%20Chrome%2013_10_2021%2017_27_15.png)
 ## Question 3 (2 marks)
 
 Explain the difference between client-side code and server-side code.
