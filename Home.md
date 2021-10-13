@@ -69,4 +69,10 @@ The purpose of a database in a web application is foremost allowing the client t
 ## Question 5 (4 marks)
 **Discuss the differences and similarities between ASP.NET Web Forms and ASP.NET Core Razor pages and explain why Razor Pages is more appropriate for modern web application development compared to Web Forms (Include at least 2 references and write at least 200 words)**
 
-[INSERT ANSWER HERE]
+ASP.NET Core Razor pages and ASP.NET WebForms are fundamentally based on the same framework, meaning the functionality and syntax of the code is easily interchangeable. Although ASP.NET Web Forms is now seen as outdated and harder to scale. This is due to the different implementations of how the code was used in conjunction with the HTML. WebForms used controllers and views, in which it was common for the controllers to be very large in size (Microsoft, 2021), further increasing the number of views and dependencies, all in all, combining everything into a functional package became time-consuming and difficult because of the Model, View, Controller workflow. The Engineering Manager at Facebook stated “MVC got really complicated really quickly,” (Abel, A, 2014), this is because of how MVC is forcefully structured, making developers fragment code to a point where it becomes too complex to alter. To combat this Razor pages removes the Model, View and Controller in preference of a more unified system, like one with fewer moving parts. Instead of the MVC approach, Razor Pages use a Page model which contains the same fundamentals but in one space that is linked to the target HTML, being simple in its nature, this allows the developer to scale and fine-tune code without having to go 3 separate stages. Therefore, Razor Pages helps to defragment the developer's code environment encourages a healthier scalable design while WebForms holds a structured platform from the start, which may be good for prototyping.
+
+**References**
+
+Abel,A Facebook: MVC Does Not Scale, Use Flux Instead (2014). Available at: https://www.infoq.com/news/2014/05/facebook-mvc-flux/
+
+Microsoft (2021). Available at: https://docs.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/develop-asp-net-core-mvc-apps#why-razor-pages
