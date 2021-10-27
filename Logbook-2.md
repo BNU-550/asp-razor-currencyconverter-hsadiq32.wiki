@@ -1,7 +1,7 @@
 # ASP.Net Web Applications
 
 ## Task 1 Razor Pages Movies (8 Marks)
-
+### [Task 1 Razor Pages Movies Github Code](https://github.com/BNU-550/asp-razor-movies-hsadiq32)
 Complete Step 1-3 of the ASP.NET Core Razor Pages Movies tutorial here:
 
 [ASP.NET Core 5.0 Razor Pages Movies Tutorial](https://docs.microsoft.com/en-gb/aspnet/core/tutorials/razor-pages/?view=aspnetcore-5.0)     
@@ -9,18 +9,18 @@ Complete Step 1-3 of the ASP.NET Core Razor Pages Movies tutorial here:
 
 Provide suitable evidence in the form of screenshots that you have:
 
-1. Successfully created a Razor Pages App
-2. Added a model
-3. Scaffolded the model 
-4. Added your 3 favourite movies
-
-Screenshot your code and working UI where appropriate
-
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
-
+### 1. Successfully created a Razor Pages App
+![](https://github.com/BNU-550/asp-razor-movies-hsadiq32/blob/main/Screenshots/Home%20page%20-%20RazorPagesMovie%20-%20Personal%20-%20Microsoft%E2%80%8B%20Edge%2025_10_2021%2020_37_11.png)
+### 2. Added a model
+![](https://github.com/BNU-550/asp-razor-movies-hsadiq32/blob/main/Screenshots/Screenshot%202021-10-25%20203946.png)
+### 3. Scaffolded the model 
+![](https://github.com/BNU-550/asp-razor-movies-hsadiq32/blob/main/Screenshots/Screenshot%202021-10-25%20204017.png)
+### 4. Added your 3 favourite movies
+![](https://github.com/BNU-550/asp-razor-movies-hsadiq32/blob/main/Screenshots/Home%20page%20-%20RazorPagesMovie%20-%20Personal%20-%20Microsoft%E2%80%8B%20Edge%2025_10_2021%2020_37_46.png)
+![](https://github.com/BNU-550/asp-razor-movies-hsadiq32/blob/main/Screenshots/Home%20page%20-%20RazorPagesMovie%20-%20Personal%20-%20Microsoft%E2%80%8B%20Edge%2025_10_2021%2020_37_15.png)
  
 ## Task 2 MVC Movies (8 Marks)
+### [Task 2 MVC Pages Movies Github Code](https://github.com/BNU-550/asp-mvc-movies-hsadiq32)
 
 Complete Step 1-2 of the ASP.NET Core MVC Movies tutorial here:
 
@@ -28,15 +28,15 @@ Complete Step 1-2 of the ASP.NET Core MVC Movies tutorial here:
 [GitHub Classroom Repository Link](https://classroom.github.com/a/XsXjq5mZ)
 
 Provide suitable evidence in the form of screenshots that you have:
-1. Created an MVC App
-2. Added and model
-3. Scaffolded a model
-4. Added your three favourite movies
-
-Screenshot your code and working UI where appropriate
-
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+### 1. Created an MVC App
+![](https://github.com/BNU-550/asp-mvc-movies-hsadiq32/blob/main/Screenshots/Home%20Page%20-%20MVC_Movies%20-%20Personal%20-%20Microsoft%E2%80%8B%20Edge%2026_10_2021%2013_48_05.png)
+### 2. Added and model
+![](https://github.com/BNU-550/asp-mvc-movies-hsadiq32/blob/main/Screenshots/Screenshot%202021-10-26%20154045.png)
+### 3. Scaffolded a model
+![](https://github.com/BNU-550/asp-mvc-movies-hsadiq32/blob/main/Screenshots/Screenshot%202021-10-26%20154152.png)
+### 4. Added your three favourite movies
+![](https://github.com/BNU-550/asp-mvc-movies-hsadiq32/blob/main/Screenshots/Home%20Page%20-%20MVC_Movies%20-%20Personal%20-%20Microsoft%E2%80%8B%20Edge%2026_10_2021%2013_48_20.png)
+![](https://github.com/BNU-550/asp-mvc-movies-hsadiq32/blob/main/Screenshots/Home%20Page%20-%20MVC_Movies%20-%20Personal%20-%20Microsoft%E2%80%8B%20Edge%2026_10_2021%2013_48_09.png)
 
 ## Task 3 Razor Pages Contoso (10 marks)
 
