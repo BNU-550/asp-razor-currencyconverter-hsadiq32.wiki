@@ -73,6 +73,6 @@ ASP.NET Core Razor pages and ASP.NET WebForms are fundamentally based on the sam
 
 **References**
 
-Abel,A Facebook: MVC Does Not Scale, Use Flux Instead (2014). Available at: https://www.infoq.com/news/2014/05/facebook-mvc-flux/
+Abel,A (2014). Facebook: MVC Does Not Scale, Use Flux Instead. Available at: https://www.infoq.com/news/2014/05/facebook-mvc-flux/
 
 Microsoft (2021). Available at: https://docs.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/develop-asp-net-core-mvc-apps#why-razor-pages
