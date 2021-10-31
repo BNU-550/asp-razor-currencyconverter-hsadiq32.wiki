@@ -39,43 +39,35 @@ Provide suitable evidence in the form of screenshots that you have:
 ![](https://github.com/BNU-550/asp-mvc-movies-hsadiq32/blob/main/Screenshots/Home%20Page%20-%20MVC_Movies%20-%20Personal%20-%20Microsoft%E2%80%8B%20Edge%2026_10_2021%2013_48_09.png)
 
 ## Task 3 Razor Pages Contoso (10 marks)
-
-Complete Step 1 of the ASP.NET Core Razor Pages tutorial here:
-
-ASP.NET Core 5.0 Razor Pages Contoso Tutorial 
+### [Task 3 Razor Pages Contoso Github Code](https://github.com/BNU-550/asp-razor-contoso-hsadiq32)
 
 Provide suitable evidence in the form of screenshots that you have:
-5. Successfully setup the ASP.NET core web app
-6. Configured a model
-7. Scaffolded the model 
-8. Initialised a database and seeded the database
-
-Use test data where the first five student names are people you know.
+### 5. Successfully setup the ASP.NET core web app
+![](https://github.com/BNU-550/asp-razor-contoso-hsadiq32/blob/main/Screenshots/setup.png)
+### 6. Configured a model
+![](https://github.com/BNU-550/asp-razor-contoso-hsadiq32/blob/main/Screenshots/configured.PNG)
+### 7. Scaffolded the model 
+![](https://github.com/BNU-550/asp-razor-contoso-hsadiq32/blob/main/Screenshots/scaffold.PNG)
+### 8. Initialised a database and seeded the database
+![](https://github.com/BNU-550/asp-razor-contoso-hsadiq32/blob/main/Screenshots/initialised.png)
 
 Screenshot your code and working UI where appropriate
-
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
 
 ## Task 4 MVC Contoso (10 marks)
 
-Complete Step 1 of the ASP.NET Core MVC Contoso tutorial here:
-
-ASP.NET Core 5.0 MVC Contoso Tutorial 
+### [Task 4 MVC Contoso Github Code](https://github.com/BNU-550/asp-mvc-contoso-hsadiq32)
 
 Provide suitable evidence in the form of screenshots that you have:
-5. Successfully setup the ASP.NET core web app
-6. Configured a model
-7. Scaffolded the model 
-8. Initialised a database and seeded the database 
-
-Use test data where the first five student names are people you know.
+### 5. Successfully setup the ASP.NET core web app
+![](https://github.com/BNU-550/asp-mvc-contoso-hsadiq32/blob/main/Screenshots/setup.png)
+### 6. Configured a model
+![](https://github.com/BNU-550/asp-mvc-contoso-hsadiq32/blob/main/Screenshots/configured.PNG)
+### 7. Scaffolded the model 
+![](https://github.com/BNU-550/asp-mvc-contoso-hsadiq32/blob/main/Screenshots/scaffold.PNG)
+### 8. Initialised a database and seeded the database
+![](https://github.com/BNU-550/asp-mvc-contoso-hsadiq32/blob/main/Screenshots/initialised.png)
 
 Screenshot your code and working UI where appropriate
-
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
-
 ## Question 5 (1 mark)
 
 Explain one benefit of using the Entity Framework (EF) approach instead of direct database querying?
