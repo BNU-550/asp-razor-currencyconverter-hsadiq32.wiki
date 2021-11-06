@@ -8,7 +8,19 @@
 5. What is a pull request
 6. What is an Issue
 
-[INSERT ANSWER HERE]
+1.) Git is a software application built for tracking changes among files in a specific directory which is commonly used for pipelining work across programmers working together developing source code. This allows developers to keep track of changes and have control over them structurally in a more systematic way. It was originally created in 2005 by Linus Torvalds for the development of the Linux Kernel.
+
+2.) Commit – In Git the command “commit” records changes to the repository which were made locally on the developer's hardware. Therefore, changes were made and Git is told to register them, this is accommodated with a comment and optional description, making changes more distinguishable.
+Push – When you “push” in Git local repository references which were updated from using the “commit” command are synced/uploaded to the remote repository online along with the changed files becoming the latest snapshot, therefore pushing updates that have been made.
+Pull – In Git the command “pull” works fundamentally in the same way as push does but goes the other way around. The Git remote repository uses its latest snapshot (repository references and data content) to be used by the local Git client to allocate files that need to be downloaded/modified locally, all in all to sync the remote and local repository.
+
+3.) In Git “clone” is a command used to create a local repository that is identical to its remote repository, this allows the user to make all edits locally rather than over an online connection which is slower and less reliable.
+
+4.) In Git “branch” is a command that creates an independent line of development, which allows the developer to implement new features without disrupting its main branch of code, serving as an abstraction for editing, staging, and committing. To do this, Git stores a branch as a reference to commit.
+
+5.)  A “pull request” is a command used for a developer to alert the repository group members they have finished developing a feature, allowing the group to review, comment, modify and merge the given feature to the main branch.
+
+6.) An “issue” in Git is used as a time-stamped flag to bring to light concerns or logic that doesn’t function properly, allowing the developer to keep track and cross-reference work efficiently, rectifying problems in a more organized manner.
 
 ## Question 2 (2 marks) – Explain what code “minification” is and why it is useful. 
 
