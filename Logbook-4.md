@@ -11,7 +11,9 @@
 1.) Git is a software application built for tracking changes among files in a specific directory which is commonly used for pipelining work across programmers working together developing source code. This allows developers to keep track of changes and have control over them structurally in a more systematic way. It was originally created in 2005 by Linus Torvalds for the development of the Linux Kernel.
 
 2.) Commit – In Git the command “commit” records changes to the repository which were made locally on the developer's hardware. Therefore, changes were made and Git is told to register them, this is accommodated with a comment and optional description, making changes more distinguishable.
+
 Push – When you “push” in Git local repository references which were updated from using the “commit” command are synced/uploaded to the remote repository online along with the changed files becoming the latest snapshot, therefore pushing updates that have been made.
+
 Pull – In Git the command “pull” works fundamentally in the same way as push does but goes the other way around. The Git remote repository uses its latest snapshot (repository references and data content) to be used by the local Git client to allocate files that need to be downloaded/modified locally, all in all to sync the remote and local repository.
 
 3.) In Git “clone” is a command used to create a local repository that is identical to its remote repository, this allows the user to make all edits locally rather than over an online connection which is slower and less reliable.
