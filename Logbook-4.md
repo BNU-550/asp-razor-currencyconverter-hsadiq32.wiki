@@ -24,7 +24,7 @@ Pull – In Git the command “pull” works fundamentally in the same way as pu
 
 ## Question 2 (2 marks) – Explain what code “minification” is and why it is useful. 
 
-[INSERT ANSWER HERE]
+Code minification is a process of reducing code and markup in scripts and web page code. By doing this, websites can load much faster, needing a lower amount data to be downloaded, done by removing redundant and unneeded code. Although, minification of code can make the source look much more unreadable as it removes user-readable layouts, making it harder to develop.
 
 ## Question 3 (4 marks) – Explain what Bootstrap is 
 Why it is useful for building web interface layouts. How many columns is the bootstrap grid system based on?
