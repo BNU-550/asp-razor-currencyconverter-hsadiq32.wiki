@@ -46,13 +46,16 @@ It would not be advantageous to build my own user and login system from scratch 
 }
 ```
 
-[INSERT ANSWER HERE]
+The question mark in the declaration indicated that the value used can be null, this means the id can be an integer or null without producing datatype error.
 
 ## Question 6 (8 marks) – demonstrate your understanding of MVC
 
 a) Explain the different roles of Models, Views, and Controllers in the MVC paradigm. 
+
 b) Where should your business logic predominantly reside (Models, Views, or Controllers)?
+
 c) Can you use C# code in your Views? (yes/no – and then explain)
+
 d) Explain the MVVM design pattern used by Razor Pages
 
 [INSERT ANSWERS HERE]
