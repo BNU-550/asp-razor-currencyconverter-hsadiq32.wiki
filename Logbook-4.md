@@ -36,7 +36,7 @@ Bootstrap is a widely used CSS Framework, made for developing mobile-friendly an
 ## Question 4 (2 mark) – User Sign Up and Login
 Explain why it would not be advantageous to build your own user registration and login system from scratch within ASP.net. What system already exists for this type of functionality?
 
-[INSERT ANSWER HERE]
+It would not be advantageous to build my own user and login system from scratch within ASP.net as it would be very time consuming, can be very buggy and have security issues because of this. While the default ASP.net login system is a tried and tested preset which has been coded to a high standard from the get-go.
 
 ## Question 5 (2 marks) – What does the question mark (?) in the following method declaration mean?
 
