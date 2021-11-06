@@ -24,12 +24,12 @@ Pull – In Git the command “pull” works fundamentally in the same way as pu
 
 ## Question 2 (2 marks) – Explain what code “minification” is and why it is useful. 
 
-Code minification is a process of reducing code and markup in scripts and web page code. By doing this, websites can load much faster, needing a lower amount data to be downloaded, done by removing redundant and unneeded code. Although, minification of code can make the source look much more unreadable as it removes user-readable layouts, making it harder to develop.
+Code minification is a process of reducing code and markup in scripts and web page code. By doing this, websites can load much faster, needing a lower amount of data to be downloaded, done by removing redundant and unneeded code. Although, minification of code can make the source look much more unreadable as it removes user-readable layouts, making it harder to develop.
 
 ## Question 3 (4 marks) – Explain what Bootstrap is 
 Why it is useful for building web interface layouts. How many columns is the bootstrap grid system based on?
 
-[INSERT ANSWER HERE]
+Bootstrap is a widely used CSS Framework, made for developing mobile-friendly and responsive websites. It is great for building web interfaces with its large range of CSS presets, which are modern and simplistic, catering for a wide range of web designs. This is all available by referencing given keywords in the class of the HTML, therefore designing a webpage can be fast and look appealing. The Bootstrap grid system uses a total of 12 columns where data inside rows will be spaced out responsive to the width of the webpage depending on the column size. These columns can be variable in size but must add up to 12 to make sure the content is composed properly onscreen.
 
 ## Question 4 (2 mark) – User Sign Up and Login
 Explain why it would not be advantageous to build your own user registration and login system from scratch within ASP.net. What system already exists for this type of functionality?
