@@ -3,7 +3,7 @@
  
 Research and explain what ASP.NET Scaffolding is and why it is useful
 
-[INSERT ANSWER HERE]
+In ASP.NET Scaffolding is a great utility used to generate code for basic CRUD templates, tailored to the users inputted code. This is return creates a data-driven website template that can include entity page templates, field page templates and filter templates. This saves time by generating the basics for you, without the need to debug and develop the same implementation from scratch.
 
 ## Task 2 (8 marks) – Showing Related Data
 
