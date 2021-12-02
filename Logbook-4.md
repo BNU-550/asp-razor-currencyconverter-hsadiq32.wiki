@@ -46,7 +46,7 @@ It would not be advantageous to build my own user and login system from scratch 
 }
 ```
 
-The question mark in the declaration indicated that the value used can be null, this means the id can be an integer or null without producing datatype error.
+The question mark in the declaration indicated that the value used can be null, this means the id can be an integer or null without producing datatype error, In addition, this can also indicate to the Entity Framework to create a database which allows null values in that specific column.
 
 ## Question 6 (8 marks) – demonstrate your understanding of MVC
 
