@@ -8,6 +8,9 @@
 5. What is a pull request
 6. What is an Issue
 
+***
+
+
 1.) Git is a software application built for tracking changes among files in a specific directory which is commonly used for pipelining work across programmers working together developing source code. This allows developers to keep track of changes and have control over them structurally in a more systematic way. It was originally created in 2005 by Linus Torvalds for the development of the Linux Kernel.
 
 2.) Commit – In Git the command “commit” records changes to the repository which were made locally on the developer's hardware. Therefore, changes were made and Git is told to register them, this is accommodated with a comment and optional description, making changes more distinguishable.
@@ -50,13 +53,16 @@ The question mark in the declaration indicated that the value used can be null, 
 
 ## Question 6 (8 marks) – demonstrate your understanding of MVC
 
-a) Explain the different roles of Models, Views, and Controllers in the MVC paradigm. 
+a. Explain the different roles of Models, Views, and Controllers in the MVC paradigm. 
 
 b) Where should your business logic predominantly reside (Models, Views, or Controllers)?
 
 c) Can you use C# code in your Views? (yes/no – and then explain)
 
 d) Explain the MVVM design pattern used by Razor Pages
+
+***
+
 
 a) Models are seen as the central logical component of a web application, holding classes that dynamically holds the app data, rules, and logic. A Model can be seen in the form of the C# programming language.
 
