@@ -14,13 +14,15 @@ Complete Step 1-3 of the ASP.NET Core Razor Pages Movies tutorial here:
 [Part 2, Razor Pages Contoso](https://docs.microsoft.com/en-us/aspnet/core/data/ef-rp/crud?view=aspnetcore-5.0#overposting)     
 [Part 2, MVC Contoso](https://docs.microsoft.com/en-us/aspnet/core/data/ef-mvc/crud?view=aspnetcore-5.0)
 
-Modify the Student Details page so that it shows the student details together with
-their enrolled course details on the one page/view
+Modify the Student Details page so that it shows the student details together with their enrolled course details on the one page/view
+
 ![](https://github.com/BNU-550/asp-razor-contoso-hsadiq32/blob/main/Screenshots/Students%20-%20Razor%20Contoso%20Haroon%20-%20Personal%20-%20Microsoft%E2%80%8B%20Edge%2002_12_2021%2017_11_10.png)
 
 ## Task 3 (4 marks) Overposting
 
 Explain what over posting is and how to protect against it.
+
+Overposting is an attack that can expose and modify unintended models using HTML manipulation to forcefully model-bind properties which are supposed to be restricted. This is possible if the request has not been patched to make use of only the required models. To rectify this, the developer could use a “BindAttribute” on an action method to essentially whitelist the request, making the restricted models inaccessible, while this does work it does require the developer to set all properties needed to bind. Another way to combat Overposting is to use two different methods or use a base class, distancing restricting properties from being accessed.
 
 ## Task 4 (20 marks) – Sort, Filter, Paging and Group
 
