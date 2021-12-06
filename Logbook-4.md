@@ -75,6 +75,6 @@ b) With business logic handling the transfer of data between the user interface 
 c) You can use C# in your Views although an @ symbol is required at the beginning of the code to notify where C# code is used. Properly formatted braces are then used to signify the end of the C# code and the transition back to standard web HTML code.
 
 d) The MVVM design pattern used by Razor Pages is a structural design pattern containing three architectural components (Model, View, Model View), each having different uses.
-Models control business logic and data, lacking a user interface, making it the front-end of the web application.
+Models control business logic and data, lacking a user interface, making it the backend of the web application.
 Views compose of the layout and structure of the user interface, moulded around the model’s logic and data, making it the front-end of the web application.
 Model Views effectively binds properties of both the model and view making it the middle-tier in the web application.
